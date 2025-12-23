@@ -1,5 +1,3 @@
-# Architecture Decisions
-
 This document describes the key architectural decisions made while building **TeamHub**, along with the reasoning behind each choice.
 
 The goal is not to claim that these decisions are universally “best”, but to clearly explain **why they are appropriate for this product, scope, and stage**.
