@@ -1,5 +1,3 @@
-# TeamHub – RBAC Middleware (v1)
-
 This document defines **server-side RBAC enforcement** for TeamHub using **Next.js App Router Route Handlers** (`app/api/**/route.ts`).
 
 RBAC must be enforced **on the server**, independent of the UI.
